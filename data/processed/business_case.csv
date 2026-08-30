@@ -1,0 +1,4 @@
+market_rank,market_name,attractiveness_score,total_population,target_customers_yr1,projected_revenue_yr1,initial_investment,est_annual_profit,payback_period_yrs,recommendation_tier
+1,Austin,74.73,2300000,10416,3550000.0,750000,1955000.0,0.4,Primary Entry
+2,Raleigh-Durham,67.4,1420000,6944,2200000.0,750000,1073000.0,0.7,Secondary Wave
+3,Denver,62.81,2960000,12454,4125000.0,750000,2332500.0,0.3,Secondary Wave

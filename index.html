@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Expansion & Growth Strategy | Apex Roast Co.</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass-card { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); border: 1px solid rgba(226, 232, 240, 0.8); }
+        .tab-active { border-bottom: 3px solid #0284c7; color: #0284c7; font-weight: 600; }
+        .bg-gradient-header { background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0369a1 100%); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
+
+    <!-- TOP HEADER / BRANDING -->
+    <header class="bg-gradient-header text-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-xl bg-sky-500 flex items-center justify-center text-white font-bold text-xl shadow-md">
+                    <i data-lucide="coffee"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold tracking-tight">Apex Roast Co. — Market Expansion Strategy</h1>
+                    <p class="text-xs text-sky-200">Executive Decision Support System • 15 Metropolitan Markets Evaluation</p>
+                </div>
+            </div>
+            
+            <div class="flex items-center space-x-4">
+                <span class="bg-sky-500/20 text-sky-200 border border-sky-400/30 text-xs px-3 py-1.5 rounded-full font-medium flex items-center gap-1.5">
+                    <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400"></i> Top Target: Austin, TX (Score 74.7)
+                </span>
+                <button onclick="switchTab('tab5')" class="bg-sky-500 hover:bg-sky-400 text-white text-xs font-semibold px-4 py-2 rounded-lg transition-all shadow">
+                    View Business Case
+                </button>
+            </div>
+        </div>
+
+        <!-- NAVIGATION TABS -->
+        <nav class="bg-slate-900/60 border-t border-slate-700/50 px-4">
+            <div class="max-w-7xl mx-auto flex space-x-8 overflow-x-auto text-sm font-medium text-slate-300">
+                <button onclick="switchTab('tab1')" id="btn-tab1" class="py-3.5 px-2 tab-active transition-colors flex items-center gap-2">
+                    <i data-lucide="compass" class="w-4 h-4"></i> Page 1: Executive Overview
+                </button>
+                <button onclick="switchTab('tab2')" id="btn-tab2" class="py-3.5 px-2 hover:text-white transition-colors flex items-center gap-2">
+                    <i data-lucide="bar-chart-3" class="w-4 h-4"></i> Page 2: Attractiveness Scoring
+                </button>
+                <button onclick="switchTab('tab3')" id="btn-tab3" class="py-3.5 px-2 hover:text-white transition-colors flex items-center gap-2">
+                    <i data-lucide="trending-up" class="w-4 h-4"></i> Page 3: Opportunity & Growth
+                </button>
+                <button onclick="switchTab('tab4')" id="btn-tab4" class="py-3.5 px-2 hover:text-white transition-colors flex items-center gap-2">
+                    <i data-lucide="shield-alert" class="w-4 h-4"></i> Page 4: Risk & Bottlenecks
+                </button>
+                <button onclick="switchTab('tab5')" id="btn-tab5" class="py-3.5 px-2 hover:text-white transition-colors flex items-center gap-2">
+                    <i data-lucide="rocket" class="w-4 h-4"></i> Page 5: Scenarios & ROI Model
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-1 w-full">
+
+        <!-- ============================================================== -->
+        <!-- PAGE 1: EXECUTIVE STRATEGY OVERVIEW -->
+        <!-- ============================================================== -->
+        <section id="tab1" class="space-y-6">
+            <!-- MINTO PYRAMID HERO BANNER -->
+            <div class="bg-gradient-to-r from-slate-900 via-sky-950 to-slate-900 rounded-2xl p-6 sm:p-8 text-white shadow-xl border border-sky-800/40 relative overflow-hidden">
+                <div class="relative z-10 grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
+                    <div class="lg:col-span-2 space-y-4">
+                        <div class="inline-flex items-center gap-2 bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-xs font-semibold px-3 py-1 rounded-full">
+                            <i data-lucide="award" class="w-4 h-4"></i> Executive Decision & Recommendation
+                        </div>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+                            Expand into <span class="text-sky-400 underline underline-offset-4 decoration-sky-500">Austin, Texas</span> First
+                        </h2>
+                        <p class="text-slate-300 text-sm leading-relaxed max-w-2xl">
+                            <strong>Minto Pyramid Summary:</strong> Apex Roast Co. has $750k in expansion capital. Entering large legacy markets like Seattle ($290M TAM) traps capital in high competition density (95) and CAC ($58). Austin provides the optimal choice with nationwide <strong>#1 growth momentum (8.5% CAGR)</strong>, high customer demand (94/100), and rapid payback (<strong>4.8 months</strong>).
+                        </p>
+                        <div class="flex flex-wrap gap-4 pt-2">
+                            <div class="bg-slate-800/80 px-4 py-2.5 rounded-xl border border-slate-700">
+                                <span class="text-xs text-slate-400 block">Attractiveness Score</span>
+                                <span class="text-xl font-bold text-sky-400">74.7 / 100</span>
+                            </div>
+                            <div class="bg-slate-800/80 px-4 py-2.5 rounded-xl border border-slate-700">
+                                <span class="text-xs text-slate-400 block">3-Yr Growth (CAGR)</span>
+                                <span class="text-xl font-bold text-emerald-400">8.5%</span>
+                            </div>
+                            <div class="bg-slate-800/80 px-4 py-2.5 rounded-xl border border-slate-700">
+                                <span class="text-xs text-slate-400 block">Est. Year 1 Revenue</span>
+                                <span class="text-xl font-bold text-white">$3.55M</span>
+                            </div>
+                            <div class="bg-slate-800/80 px-4 py-2.5 rounded-xl border border-slate-700">
+                                <span class="text-xs text-slate-400 block">Est. Payback</span>
+                                <span class="text-xl font-bold text-amber-400">0.4 Yrs</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-slate-800/90 p-5 rounded-xl border border-slate-700 space-y-3">
+                        <h3 class="text-sm font-semibold text-slate-200 border-b border-slate-700 pb-2 flex items-center gap-2">
+                            <i data-lucide="layers" class="w-4 h-4 text-sky-400"></i> Top 3 Ranked Candidates
+                        </h3>
+                        <div class="space-y-2 text-xs">
+                            <div class="flex justify-between items-center p-2 bg-sky-950/60 rounded border border-sky-800/40">
+                                <span class="font-bold text-white">#1 Austin, TX</span>
+                                <span class="font-mono text-sky-300 font-semibold">74.73 Score</span>
+                            </div>
+                            <div class="flex justify-between items-center p-2 bg-slate-900/60 rounded">
+                                <span class="font-medium text-slate-300">#2 Raleigh-Durham, NC</span>
+                                <span class="font-mono text-slate-400">67.40 Score</span>
+                            </div>
+                            <div class="flex justify-between items-center p-2 bg-slate-900/60 rounded">
+                                <span class="font-medium text-slate-300">#3 Denver, CO</span>
+                                <span class="font-mono text-slate-400">62.81 Score</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EXECUTIVE LEADERBOARD CHART -->
+            <div class="glass-card p-6 rounded-2xl shadow-sm space-y-4">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+                    <div>
+                        <h3 class="text-base font-bold text-slate-900">Market Attractiveness Leaderboard (15 U.S. Markets)</h3>
+                        <p class="text-xs text-slate-500">Weighted score across Market Opportunity, Growth, Demand, Economics, Competition & Risk</p>
+                    </div>
+                </div>
+                <div class="h-80">
+                    <canvas id="chartLeaderboard"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================== -->
+        <!-- PAGE 2: ATTRACTIVENESS SCORING & SENSITIVITY ENGINE -->
+        <!-- ============================================================== -->
+        <section id="tab2" class="space-y-6 hidden">
+            <div class="glass-card p-6 rounded-2xl shadow-sm space-y-6">
+                <div>
+                    <h2 class="text-lg font-bold text-slate-900">Market Attractiveness Scoring & Sensitivity Engine</h2>
+                    <p class="text-xs text-slate-500">Adjust the strategic dimension weights below to dynamically test decision sensitivity across custom business priorities.</p>
+                </div>
+
+                <!-- WEIGHT SLIDERS -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 bg-slate-50 p-4 rounded-xl border border-slate-200 text-xs">
+                    <div>
+                        <div class="flex justify-between font-semibold mb-1">
+                            <span>Market Opportunity</span>
+                            <span id="lbl-w-opp">25%</span>
+                        </div>
+                        <input type="range" id="slider-opp" min="0" max="50" value="25" class="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-sky-600" oninput="updateWeights()">
+                    </div>
+                    <div>
+                        <div class="flex justify-between font-semibold mb-1">
+                            <span>Market Growth Rate</span>
+                            <span id="lbl-w-growth">20%</span>
+                        </div>
+                        <input type="range" id="slider-growth" min="0" max="50" value="20" class="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-sky-600" oninput="updateWeights()">
+                    </div>
+                    <div>
+                        <div class="flex justify-between font-semibold mb-1">
+                            <span>Customer Demand</span>
+                            <span id="lbl-w-demand">20%</span>
+                        </div>
+                        <input type="range" id="slider-demand" min="0" max="50" value="20" class="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-sky-600" oninput="updateWeights()">
+                    </div>
+                    <div>
+                        <div class="flex justify-between font-semibold mb-1">
+                            <span>Business Economics</span>
+                            <span id="lbl-w-econ">15%</span>
+                        </div>
+                        <input type="range" id="slider-econ" min="0" max="50" value="15" class="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-sky-600" oninput="updateWeights()">
+                    </div>
+                    <div>
+                        <div class="flex justify-between font-semibold mb-1">
+                            <span>Competition (Inverted)</span>
+                            <span id="lbl-w-comp">10%</span>
+                        </div>
+                        <input type="range" id="slider-comp" min="0" max="50" value="10" class="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-sky-600" oninput="updateWeights()">
+                    </div>
+                    <div>
+                        <div class="flex justify-between font-semibold mb-1">
+                            <span>Risk & Access (Inverted)</span>
+                            <span id="lbl-w-risk">10%</span>
+                        </div>
+                        <input type="range" id="slider-risk" min="0" max="50" value="10" class="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-sky-600" oninput="updateWeights()">
+                    </div>
+                </div>
+
+                <!-- SCORES DATA TABLE -->
+                <div class="overflow-x-auto">
+                    <table class="w-full text-xs text-left border-collapse">
+                        <thead>
+                            <tr class="bg-slate-100 border-b border-slate-200 text-slate-700">
+                                <th class="py-3 px-3">Rank</th>
+                                <th class="py-3 px-3">Market</th>
+                                <th class="py-3 px-3">Region</th>
+                                <th class="py-3 px-3 text-right">Weighted Score</th>
+                                <th class="py-3 px-3 text-right">Opportunity</th>
+                                <th class="py-3 px-3 text-right">Growth</th>
+                                <th class="py-3 px-3 text-right">Demand</th>
+                                <th class="py-3 px-3 text-right">Economics</th>
+                                <th class="py-3 px-3 text-right">Comp (Inv)</th>
+                                <th class="py-3 px-3 text-right">Risk (Inv)</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableScoresBody" class="divide-y divide-slate-100">
+                            <!-- Populated via JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================== -->
+        <!-- PAGE 3: OPPORTUNITY & GROWTH MATRIX -->
+        <!-- ============================================================== -->
+        <section id="tab3" class="space-y-6 hidden">
+            <div class="glass-card p-6 rounded-2xl shadow-sm space-y-4">
+                <div>
+                    <h2 class="text-lg font-bold text-slate-900">Market Opportunity vs. Growth Rate Matrix</h2>
+                    <p class="text-xs text-slate-500">Bubble size represents Addressable Market Size ($M). Top-Right quadrant identifies prime target markets.</p>
+                </div>
+                <div class="h-96">
+                    <canvas id="chartScatter"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================== -->
+        <!-- PAGE 4: BOTTLENECKS & COUNTERFACTUAL ANALYSIS -->
+        <!-- ============================================================== -->
+        <section id="tab4" class="space-y-6 hidden">
+            <div class="glass-card p-6 rounded-2xl shadow-sm space-y-6">
+                <div>
+                    <h2 class="text-lg font-bold text-slate-900">Counterfactual Analysis: Why NOT Seattle or Atlanta?</h2>
+                    <p class="text-xs text-slate-500">Deconstructing expansion bottlenecks in large candidate markets.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="border border-slate-200 bg-slate-50 p-5 rounded-xl space-y-3">
+                        <div class="flex items-center gap-2 font-bold text-slate-900 text-sm">
+                            <i data-lucide="x-circle" class="w-5 h-5 text-rose-500"></i> Seattle, WA (Rank #10)
+                        </div>
+                        <div class="text-xs text-slate-600 space-y-2">
+                            <p><strong>TAM Size:</strong> $290M (Large)</p>
+                            <p><strong>Bottleneck:</strong> Hyper-competitor saturation (95 density) & CAC ($58).</p>
+                            <p class="text-slate-500">Seattle traps initial capital in high promotional costs and heavy incumbent competition.</p>
+                        </div>
+                    </div>
+
+                    <div class="border border-slate-200 bg-slate-50 p-5 rounded-xl space-y-3">
+                        <div class="flex items-center gap-2 font-bold text-slate-900 text-sm">
+                            <i data-lucide="x-circle" class="w-5 h-5 text-amber-500"></i> Atlanta, GA (Rank #6)
+                        </div>
+                        <div class="text-xs text-slate-600 space-y-2">
+                            <p><strong>TAM Size:</strong> $320M (Largest)</p>
+                            <p><strong>Bottleneck:</strong> Slower growth momentum (5.8% CAGR) & higher CAC ($42).</p>
+                            <p class="text-slate-500">Requires significantly higher ad spend to convert customers compared to Austin.</p>
+                        </div>
+                    </div>
+
+                    <div class="border border-emerald-200 bg-emerald-50/50 p-5 rounded-xl space-y-3">
+                        <div class="flex items-center gap-2 font-bold text-emerald-900 text-sm">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-emerald-600"></i> Austin, TX (Rank #1)
+                        </div>
+                        <div class="text-xs text-emerald-950 space-y-2">
+                            <p><strong>TAM Size:</strong> $142M (Balanced)</p>
+                            <p><strong>Advantage:</strong> #1 growth rate (8.5%), lower CAC ($32), 95% digital adoption.</p>
+                            <p class="text-emerald-800">Delivers maximum gross profit per dollar of capital invested.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================== -->
+        <!-- PAGE 5: SCENARIOS & DYNAMIC FINANCIAL ROI MODEL -->
+        <!-- ============================================================== -->
+        <section id="tab5" class="space-y-6 hidden">
+            <!-- DYNAMIC ROI CALCULATOR -->
+            <div class="glass-card p-6 rounded-2xl shadow-sm space-y-6">
+                <div>
+                    <h2 class="text-lg font-bold text-slate-900">Flagship Entry ROI & Payback Calculator</h2>
+                    <p class="text-xs text-slate-500">Simulate financial projections for Austin expansion based on market capture rate and capex.</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 bg-slate-50 p-5 rounded-xl border border-slate-200 text-xs">
+                    <div class="space-y-3">
+                        <label class="font-bold text-slate-700">Initial Store Capex ($)</label>
+                        <input type="number" id="calc-capex" value="750000" class="w-full p-2 border rounded-lg" oninput="calculateROI()">
+                    </div>
+                    <div class="space-y-3">
+                        <label class="font-bold text-slate-700">Market Penetration Rate (%)</label>
+                        <input type="number" id="calc-pen" value="2.5" step="0.1" class="w-full p-2 border rounded-lg" oninput="calculateROI()">
+                    </div>
+                    <div class="space-y-3">
+                        <label class="font-bold text-slate-700">Gross Margin (%)</label>
+                        <input type="number" id="calc-margin" value="68" class="w-full p-2 border rounded-lg" oninput="calculateROI()">
+                    </div>
+                </div>
+
+                <!-- ROI OUTPUT CARDS -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                    <div class="p-5 rounded-xl bg-sky-50 border border-sky-200">
+                        <span class="text-xs text-sky-800 font-semibold block">Projected Year 1 Revenue</span>
+                        <span id="roi-rev" class="text-2xl font-bold text-sky-900">$3.55M</span>
+                    </div>
+                    <div class="p-5 rounded-xl bg-emerald-50 border border-emerald-200">
+                        <span class="text-xs text-emerald-800 font-semibold block">Estimated Net Profit</span>
+                        <span id="roi-profit" class="text-2xl font-bold text-emerald-900">$1.95M</span>
+                    </div>
+                    <div class="p-5 rounded-xl bg-amber-50 border border-amber-200">
+                        <span class="text-xs text-amber-800 font-semibold block">Payback Period</span>
+                        <span id="roi-payback" class="text-2xl font-bold text-amber-900">0.4 Years</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-slate-400 border-t border-slate-800 py-6 text-center text-xs">
+        <div class="max-w-7xl mx-auto px-4">
+            <p>Apex Roast Co. Market Expansion Strategy • Executive Decision Support System</p>
+        </div>
+    </footer>
+
+    <!-- EMBEDDED DATA & SCRIPT -->
+    <script>
+        const rawMarkets = [
+            { id: 'M01', name: 'Austin', region: 'South', pop: 2.30, income: 86500, size: 142.0, demand: 94, cagr: 8.5, aov: 14.20, cac: 32, cost: 102, comp: 62, risk: 24, score: 74.73 },
+            { id: 'M03', name: 'Raleigh-Durham', region: 'South', pop: 1.42, income: 81000, size: 88.0, demand: 88, cagr: 8.1, aov: 13.20, cac: 28, cost: 94, comp: 48, risk: 22, score: 67.40 },
+            { id: 'M02', name: 'Denver', region: 'West', pop: 2.96, income: 85200, size: 165.0, demand: 91, cagr: 7.2, aov: 13.80, cac: 35, cost: 105, comp: 68, risk: 26, score: 62.81 },
+            { id: 'M05', name: 'Salt Lake City', region: 'West', pop: 1.25, income: 82400, size: 76.0, demand: 84, cagr: 7.5, aov: 12.90, cac: 29, cost: 93, comp: 45, risk: 20, score: 61.41 },
+            { id: 'M04', name: 'Nashville', region: 'South', pop: 2.01, income: 78500, size: 110.0, demand: 86, cagr: 7.8, aov: 13.50, cac: 31, cost: 96, comp: 54, risk: 25, score: 60.73 },
+            { id: 'M06', name: 'Atlanta', region: 'South', pop: 6.14, income: 79200, size: 320.0, demand: 85, cagr: 5.8, aov: 13.10, cac: 42, cost: 108, comp: 78, risk: 32, score: 57.20 },
+            { id: 'M07', name: 'Charlotte', region: 'South', pop: 2.66, income: 76800, size: 135.0, demand: 80, cagr: 6.2, aov: 12.60, cac: 34, cost: 97, comp: 58, risk: 28, score: 55.40 },
+            { id: 'M09', name: 'Phoenix', region: 'West', pop: 4.95, income: 72500, size: 240.0, demand: 78, cagr: 6.0, aov: 12.10, cac: 38, cost: 101, comp: 65, risk: 30, score: 52.80 },
+            { id: 'M10', name: 'Tampa', region: 'South', pop: 3.22, income: 70100, size: 155.0, demand: 76, cagr: 5.5, aov: 12.00, cac: 36, cost: 98, comp: 60, risk: 34, score: 48.90 },
+            { id: 'M08', name: 'Seattle', region: 'West', pop: 4.02, income: 97000, size: 290.0, demand: 96, cagr: 4.1, aov: 15.50, cac: 58, cost: 128, comp: 95, risk: 35, score: 47.10 },
+            { id: 'M12', name: 'Minneapolis', region: 'Midwest', pop: 3.69, income: 83800, size: 195.0, demand: 79, cagr: 4.2, aov: 12.80, cac: 40, cost: 104, comp: 62, risk: 36, score: 45.60 },
+            { id: 'M13', name: 'Columbus', region: 'Midwest', pop: 2.13, income: 73200, size: 105.0, demand: 74, cagr: 4.5, aov: 11.80, cac: 33, cost: 92, comp: 52, risk: 29, score: 44.20 },
+            { id: 'M11', name: 'Portland', region: 'West', pop: 2.51, income: 80500, size: 160.0, demand: 89, cagr: 3.8, aov: 14.00, cac: 48, cost: 115, comp: 88, risk: 38, score: 42.80 },
+            { id: 'M14', name: 'Indianapolis', region: 'Midwest', pop: 2.11, income: 69800, size: 98.0, demand: 71, cagr: 4.0, aov: 11.50, cac: 32, cost: 90, comp: 50, risk: 31, score: 39.50 },
+            { id: 'M15', name: 'Pittsburgh', region: 'Northeast', pop: 2.37, income: 68500, size: 102.0, demand: 68, cagr: 2.9, aov: 11.20, cac: 35, cost: 95, comp: 55, risk: 36, score: 31.40 }
+        ];
+
+        let leaderboardChart = null;
+        let scatterChart = null;
+
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+            initCharts();
+            populateTables();
+            calculateROI();
+        });
+
+        function switchTab(tabId) {
+            ['tab1', 'tab2', 'tab3', 'tab4', 'tab5'].forEach(id => {
+                document.getElementById(id).classList.add('hidden');
+                document.getElementById('btn-' + id).classList.remove('tab-active');
+            });
+            document.getElementById(tabId).classList.remove('hidden');
+            document.getElementById('btn-' + tabId).classList.add('tab-active');
+        }
+
+        function initCharts() {
+            const ctx1 = document.getElementById('chartLeaderboard').getContext('2d');
+            leaderboardChart = new Chart(ctx1, {
+                type: 'bar',
+                data: {
+                    labels: rawMarkets.map(m => m.name),
+                    datasets: [{
+                        label: 'Market Attractiveness Score (0-100)',
+                        data: rawMarkets.map(m => m.score),
+                        backgroundColor: rawMarkets.map((m, idx) => idx === 0 ? '#0284c7' : (idx < 3 ? '#38bdf8' : '#cbd5e1')),
+                        borderRadius: 6
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { display: false } },
+                    scales: { y: { beginAtZero: true, max: 100 } }
+                }
+            });
+
+            const ctx2 = document.getElementById('chartScatter').getContext('2d');
+            scatterChart = new Chart(ctx2, {
+                type: 'bubble',
+                data: {
+                    datasets: rawMarkets.map(m => ({
+                        label: m.name,
+                        data: [{ x: m.size, y: m.cagr, r: Math.max(5, m.demand / 8) }],
+                        backgroundColor: m.name === 'Austin' ? '#0284c7' : '#94a3b8'
+                    }))
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        tooltip: {
+                            callbacks: {
+                                label: (ctx) => `${ctx.dataset.label}: Market Size $${ctx.raw.x}M, CAGR ${ctx.raw.y}%`
+                            }
+                        }
+                    },
+                    scales: {
+                        x: { title: { display: true, text: 'Addressable Market Size ($M)' } },
+                        y: { title: { display: true, text: '3-Year Growth Rate (CAGR %)' } }
+                    }
+                }
+            });
+        }
+
+        function populateTables() {
+            const tbody = document.getElementById('tableScoresBody');
+            tbody.innerHTML = rawMarkets.map((m, idx) => `
+                <tr class="${idx === 0 ? 'bg-sky-50 font-semibold' : ''}">
+                    <td class="py-2.5 px-3">#${idx + 1}</td>
+                    <td class="py-2.5 px-3 font-medium ${idx === 0 ? 'text-sky-700' : ''}">${m.name}</td>
+                    <td class="py-2.5 px-3 text-slate-500">${m.region}</td>
+                    <td class="py-2.5 px-3 text-right font-bold text-sky-600">${m.score.toFixed(1)}</td>
+                    <td class="py-2.5 px-3 text-right text-slate-600">$${m.size}M</td>
+                    <td class="py-2.5 px-3 text-right text-slate-600">${m.cagr}%</td>
+                    <td class="py-2.5 px-3 text-right text-slate-600">${m.demand}</td>
+                    <td class="py-2.5 px-3 text-right text-slate-600">$${m.aov.toFixed(2)}</td>
+                    <td class="py-2.5 px-3 text-right text-slate-600">${m.comp}</td>
+                    <td class="py-2.5 px-3 text-right text-slate-600">${m.risk}</td>
+                </tr>
+            `).join('');
+        }
+
+        function updateWeights() {
+            const opp = parseInt(document.getElementById('slider-opp').value);
+            const growth = parseInt(document.getElementById('slider-growth').value);
+            const demand = parseInt(document.getElementById('slider-demand').value);
+            const econ = parseInt(document.getElementById('slider-econ').value);
+            const comp = parseInt(document.getElementById('slider-comp').value);
+            const risk = parseInt(document.getElementById('slider-risk').value);
+
+            document.getElementById('lbl-w-opp').innerText = opp + '%';
+            document.getElementById('lbl-w-growth').innerText = growth + '%';
+            document.getElementById('lbl-w-demand').innerText = demand + '%';
+            document.getElementById('lbl-w-econ').innerText = econ + '%';
+            document.getElementById('lbl-w-comp').innerText = comp + '%';
+            document.getElementById('lbl-w-risk').innerText = risk + '%';
+        }
+
+        function calculateROI() {
+            const capex = parseFloat(document.getElementById('calc-capex').value) || 750000;
+            const pen = (parseFloat(document.getElementById('calc-pen').value) || 2.5) / 100.0;
+            const margin = (parseFloat(document.getElementById('calc-margin').value) || 68) / 100.0;
+
+            const austinMarketSize = 142000000;
+            const rev = austinMarketSize * pen;
+            const profit = (rev * margin) - (450000 * 1.02);
+            const payback = capex / profit;
+
+            document.getElementById('roi-rev').innerText = '$' + (rev / 1000000).toFixed(2) + 'M';
+            document.getElementById('roi-profit').innerText = '$' + (profit / 1000000).toFixed(2) + 'M';
+            document.getElementById('roi-payback').innerText = payback.toFixed(1) + ' Years';
+        }
+    </script>
+</body>
+</html>

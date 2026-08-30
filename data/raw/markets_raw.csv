@@ -1,0 +1,16 @@
+market_id,market_name,region,population,median_income,est_market_size_millions,demand_index,cagr_3yr_pct,existing_stores,avg_order_value,cac_dollars,operating_cost_index,competitor_density_score,market_risk_score,logistics_access_score,digital_adoption_score,strategic_fit_score
+M01,Austin,South,2300000,86500,142.0,94,8.5,0,14.20,32,102,62,24,92,95,94
+M02,Denver,West,2960000,85200,165.0,91,7.2,0,13.80,35,105,68,26,88,92,91
+M03,Raleigh-Durham,South,1420000,81000,88.0,88,8.1,0,13.20,28,94,48,22,86,90,89
+M04,Nashville,South,2010000,78500,110.0,86,7.8,0,13.50,31,96,54,25,84,88,87
+M05,Salt Lake City,West,1250000,82400,76.0,84,7.5,0,12.90,29,93,45,20,82,89,86
+M06,Atlanta,South,6140000,79200,320.0,85,5.8,0,13.10,42,108,78,32,94,87,84
+M07,Charlotte,South,2660000,76800,135.0,80,6.2,0,12.60,34,97,58,28,88,84,81
+M08,Seattle,West,4020000,97000,290.0,96,4.1,0,15.50,58,128,95,35,96,96,82
+M09,Phoenix,West,4950000,72500,240.0,78,6.0,0,12.10,38,101,65,30,90,82,78
+M10,Tampa,South,3220000,70100,155.0,76,5.5,0,12.00,36,98,60,34,86,80,76
+M11,Portland,West,2510000,80500,160.0,89,3.8,0,14.00,48,115,88,38,88,91,74
+M12,Minneapolis,Midwest,3690000,83800,195.0,79,4.2,0,12.80,40,104,62,36,85,85,73
+M13,Columbus,Midwest,2130000,73200,105.0,74,4.5,0,11.80,33,92,52,29,82,81,71
+M14,Indianapolis,Midwest,2110000,69800,98.0,71,4.0,0,11.50,32,90,50,31,80,78,68
+M15,Pittsburgh,Northeast,2370000,68500,102.0,68,2.9,0,11.20,35,95,55,36,78,76,63
