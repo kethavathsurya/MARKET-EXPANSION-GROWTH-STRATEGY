@@ -53,7 +53,7 @@ The central business question is:
 - **3-Year Growth Rate (CAGR):** **8.5%** (Rank #1 nationwide)
 - **Customer Demand Index:** **94 / 100** (Average Order Value: $14.20, Digital Adoption: 95%)
 - **Base Year 1 Revenue Projection:** **$3.55 Million**
-- **Payback Period:** **0.4 Years (~4.8 months)** on initial $750,000 launch capital
+- - **Payback Period:** **0.4 Years (~4.6 months)** based on projected annual net operating income and an initial $750,000 investment.
 
 ### Why Austin over Alternatives?
 1. **vs. Raleigh-Durham (#2, Score 67.40):** Austin has a significantly larger addressable market ($142M vs $88M) while maintaining superior growth momentum.
