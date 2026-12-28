@@ -2,22 +2,32 @@
 
 > **Portfolio Project:** Strategy Analyst / Business Analyst / Data Analyst Case Study  
 > **Company:** Apex Roast Co. (Specialty Coffee & Craft Beverage Retail)  
-> **Interactive Dashboard URL:** [http://localhost:5173](http://localhost:5173)
+>  **Dashboard:** Interactive dashboard available for local execution (see Quick Start).
 
 ---
 
-## ⚡ Quick Start / Setup Commands (Short & Simple)
+## ⚡ Quick Start
 
-### 1. View Built Interactive Dashboard (Live Web App)
-The executive dashboard is pre-built and currently running live on your machine!
-- Open your browser and go to: **[http://localhost:5173](http://localhost:5173)**
-- If you ever need to restart the web server manually, run:
+### 1. View the Interactive Dashboard
+
+The project includes an interactive executive dashboard.
+
+To run it locally:
+
 ```bash
 python -m http.server 5173
 ```
 
-### 2. Run Python Analytics Engine & Generate Datasets
-To re-run data cleaning, market scoring, 2x2 segmentation, and scenario modeling:
+Open your browser and visit:
+
+```text
+http://localhost:5173
+```
+
+### 2. Run the Python Analytics Pipeline
+
+Run the following commands from the project root directory:
+
 ```bash
 python python/data_cleaning.py
 python python/market_scoring.py
@@ -25,8 +35,6 @@ python python/market_segmentation.py
 python python/scenario_analysis.py
 python python/eda.py
 ```
-
----
 
 ## 🎯 1. Business Problem & Central Question
 
