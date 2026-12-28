@@ -61,8 +61,31 @@ The central business question is:
 3. **vs. Seattle/Atlanta:** Seattle ($290M) and Atlanta ($320M) are large, but saturated with incumbent competitors (density > 78) and high CAC ($42–$58).
 
 ---
+## 💰 3. Financial Assumptions & Calculation
 
-## 📊 3. Analytical Framework & Methodology
+The financial model evaluates the potential first-year performance of entering each shortlisted market using a consistent set of business assumptions.
+
+### Key Base-Case Assumptions
+
+| Parameter | Assumption |
+|---|---:|
+| Initial Store Investment | $750,000 |
+| Gross Margin | 68% |
+| Cost of Goods Sold | 32% |
+| Base Market Penetration | 2.5% |
+| Annual Operating Expense Baseline | $450,000 |
+| Annual Visits per Loyal Customer | 24 |
+
+### Austin Financial Calculation
+
+1. **Projected Revenue:** $142M addressable market × 2.5% penetration = **$3.55M**.
+2. **Gross Profit:** $3.55M × 68% gross margin = **$2.414M**.
+3. **Operating Expenses:** $450,000 × 1.02 operating cost index = **$459,000**.
+4. **Net Operating Income:** $2.414M − $459,000 = **$1.955M**.
+5. **Estimated Payback:** $750,000 initial investment ÷ $1.955M annual net operating income = **0.384 years (~4.6 months)**.
+
+**Note:** These figures are model-based projections using synthetic market data and illustrative business assumptions. The simplified payback calculation assumes the projected annual operating income is achieved and does not represent guaranteed real-world cash-flow recovery.
+## 📊 4. Analytical Framework & Methodology
 
 ```
 Data Cleaning & Per-Capita Scaling
@@ -86,7 +109,7 @@ Defensible Expansion Recommendation & 90/180-Day Plan
 
 ---
 
-## 🥇 4. Top 5 Market Leaderboard (Base Case)
+## 🥇 5. Top 5 Market Leaderboard (Base Case)
 
 | Rank | Market Name | Region | Attractiveness Score | 3-Yr CAGR | Customer Demand Index | Est. Year 1 Base Revenue | Payback Period |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -98,7 +121,7 @@ Defensible Expansion Recommendation & 90/180-Day Plan
 
 ---
 
-## 📅 5. 90-Day & 180-Day Action Plan
+## 📅 6. 90-Day & 180-Day Action Plan
 
 ### First 90 Days (Phase 1: Validation & Setup)
 - **Site Selection:** Finalize 3-year commercial lease in South Congress / Downtown Austin corridor.
@@ -114,7 +137,7 @@ Defensible Expansion Recommendation & 90/180-Day Plan
 
 ---
 
-## 📂 6. Repository File Structure
+## 📂 7. Repository File Structure
 
 ```
 Market-Expansion-Growth-Strategy/
